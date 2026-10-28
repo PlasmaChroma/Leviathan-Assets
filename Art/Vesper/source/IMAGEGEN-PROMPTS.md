@@ -1,0 +1,31 @@
+# VESPER hybrid 03 — image generation prompts
+
+Method: built-in image generation. The dark hybrid uses a position-only surface guide, the flowing original VESPER artwork, and the structured revision02 artwork as references. Pearl is a material-only edit of the resulting dark surface. Native controls, vector lettering and live animation remain separate layers.
+
+## Dark hybrid / Obsidian
+
+Use case: ui-mockup / sketch-to-render. Asset: finished dark raster background for the VESPER premium synthesizer module, flat front-on 15:19 portrait panel, ideally 1200x1520. Make a HYBRID of the first design's fluid artistic elegance and the second design's useful physical depth. Image 1 is a placement-only guide: the oval aperture and two curved cutouts are real openings; all pink dotted circles and fine pink horizontal lines are TEMPORARY CONTROL/LABEL KEEPOUT GUIDES and MUST disappear completely. They only identify quiet surfaces where existing control assets/text will later go. Image 2 is the PRIMARY material/form reference, the original Vesper flowing sculptural panel. Recover its satin blue-black surfaces, elegant continuous curves, restrained polished highlights, and spacious sculptural beauty. Image 3 is a SECONDARY depth reference: borrow ONLY the sensation of a raised front panel with glimpses of circuitry beneath it. Discard its individual cells, hexagonal knob pockets, plaques, dense bevels, armor, and straight dividers.
+
+Design a coherent continuous front skin flowing around the chamber and control groups, like beautifully sculpted premium musical hardware. Broad gentle S-curves and shallow surface elevation changes should give it motion and personality. Create a few large calm surfaces; no small compartment matrix. Keep the exact oval black display opening in the guide at center(150,71) in a300x380 coordinate system, width129,height63. Its rim should be a smooth refined oval with thin satin titanium/champagne edge highlights and faint cyan/violet reflections. Around that, uninterrupted smooth mounting surfaces for all controls: absolutely no circles, recesses, holes, collars, discs, rings, individual platforms or outlines at the pink marker locations. Native knobs and jacks will supply their own hardware detail later.
+
+Preserve exactly TWO narrow curved apertures below and beside the oval in the empty spaces flanking the central timing lane, following the guide. Through those cuts, reveal a genuinely deeper nearly black circuit plane: a few delicate cyan/violet circuit traces, tiny vias and fine restrained technical detail. Give the cut lips thickness, soft bevels and occlusion shadows so the foreground skin appears to float above that back plane. No circuitry printed over the front surface. Curves flow into and out of these cutouts gracefully.
+
+The bottom stereo connection row sits on one continuous shallow terrace across the width, with a gently flowing upper lip around y305/380. Keep every guide label location quiet with uniform material and good contrast, especially the bottom y316 labels. No high-contrast ridges crossing control or text keepouts. Title area and footer stay empty and calm, integrated into the same design. Palette: deep navy graphite satin, soft blue and violet reflected light, restrained warm pale-metal glints, very limited luminous traces confined to circuit windows. Material looks polished and joyful, neither grungy nor industrial. Rich form, minimal ornament. Preserve the full panel edge and geometry; no perspective or external scene. NO text, logos, typography, screws, controls, sockets, waveform, ticks, pink markers, label plaques or octagons. The result should read as artwork with functional structure, not a technical grid.
+
+Inputs, in order:
+
+1. source/Vesper-structure-guide.png — macro surface and placement-only guide. The pink dashed circles and text baselines are temporary keepout markers, never runtime artwork.
+2. source/reference/Vesper-01-fluid.png — primary reference for the flowing material and form.
+3. source/reference/Vesper-02-structured.png — secondary reference for foreground/background depth and circuitry.
+
+Result: source/Vesper-obsidian-generated.png.
+
+## Pearl
+
+Use case: precise-object-edit / material change. Create the matching PEARL LIGHT finish of this exact VESPER hybrid panel background. Change only the front-surface material and illumination. Preserve the full 15:19 crop, exact oval display position and size, all broad flowing curves, the two curved circuit windows, the narrow cuts and their depth, the continuous lower stereo terrace, title area and footer geometry. The large foreground face becomes elegant pale pearlescent satin titanium with softly brushed highlights, a little warm ivory in reflected light and restrained cyan/violet edge reflections. The smooth curved lips and oval rim should retain delicate champagne/silver highlights. Keep enough gentle midtone shape to read as sculpted hardware; avoid washed-out flat white. Keep the oval display glass black. Keep both circuit recesses very dark and visibly behind the front skin, preserving their delicate cyan/violet traces and tiny vias. Main front surfaces including title, labels' clear space, and lower terrace must be pale and quiet enough for dark overlaid lettering. The footer may be a soft silver inset, same material family. No added texture clutter, no grunge, no plate seams, no individual control recesses, circles, collars or label plaques. No text, logos, controls, sockets, screws, waveforms, marks or ticks. Do not alter the geometry or move anything. Premium flowing instrument artwork with a single beautiful exterior and small glimpses of its inner mechanism, exactly matching the dark version's shape.
+
+Input: source/Vesper-obsidian-generated.png. Result: source/Vesper-pearl-generated.png.
+
+## Assembly
+
+The control geometry, stereo bindings and animation are unchanged from revision02. Only material surfaces and vector label styling change. Source images are resampled to exact 300×380, 600×760 and 1200×1520 RGB PNGs. Labels are exported as outlined SVG paths, and the existing Leviathan controls are composited separately for preview. The same native widget classes are used at runtime.

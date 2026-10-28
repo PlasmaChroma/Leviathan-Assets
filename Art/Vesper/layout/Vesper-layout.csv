@@ -1,0 +1,37 @@
+id,kind,label,x_px,y_px,x_mm,y_mm,width_px,height_px,widget,bipolar
+LEVEL_PARAM,param,Input level,40,337,13.546667,114.130667,34,34,Eclipse2Knob,False
+MIX_PARAM,param,Dry/wet mix; CV attenuation when Mix CV is connected,260,337,88.053333,114.130667,34,34,Eclipse2Knob,False
+SIZE_PARAM,param,Space size,44,68,14.901333,23.029333,46,46,LeviathanHaloKnob2,False
+SIZE_CV_AMOUNT_PARAM,param,Size CV attenuverter,44,119,14.901333,40.301333,24,24,BipolarDarkTinyClockworkGearKnob,True
+SPEED_PARAM,param,Internal modulation rate,40,209,13.546667,70.781333,34,34,Eclipse2Knob,False
+PREDELAY_PARAM,param,Pre-delay,150,144,50.8,48.768,34,34,Eclipse2Knob,False
+ABSORB_PARAM,param,Absorption,260,209,88.053333,70.781333,34,34,Eclipse2Knob,False
+DEPTH_PARAM,param,Bipolar modulation depth / character,95,209,32.173333,70.781333,34,34,Eclipse2Knob,True
+DEPTH_CV_AMOUNT_PARAM,param,Depth CV attenuverter,95,250,32.173333,84.666667,24,24,BipolarDarkTinyClockworkGearKnob,True
+TILT_PARAM,param,Bipolar spectral tilt,205,209,69.426667,70.781333,34,34,Eclipse2Knob,True
+TILT_CV_AMOUNT_PARAM,param,Tilt CV attenuverter,205,250,69.426667,84.666667,24,24,BipolarDarkTinyClockworkGearKnob,True
+DECAY_PARAM,param,Reverb feedback / decay,256,68,86.698667,23.029333,46,46,LeviathanHaloKnob2,False
+DECAY_CV_AMOUNT_PARAM,param,Decay CV attenuverter,256,119,86.698667,40.301333,24,24,BipolarDarkTinyClockworkGearKnob,True
+REVERSE_PARAM,param,Momentary reverse button,150,228,50.8,77.216,24,24,GoldButton,False
+SIZE_CV_INPUT,input,Size CV,44,153,14.901333,51.816,24.5,24.5,Magitek2InputJack,False
+DECAY_CV_INPUT,input,Decay CV,256,153,86.698667,51.816,24.5,24.5,Magitek2InputJack,False
+PREDELAY_CV_INPUT,input,Pre-delay CV,150,185,50.8,62.653333,24.5,24.5,Magitek2InputJack,False
+SPEED_CV_INPUT,input,Speed CV,40,289,13.546667,97.874667,24.5,24.5,Magitek2InputJack,False
+DEPTH_CV_INPUT,input,Depth CV,95,289,32.173333,97.874667,24.5,24.5,Magitek2InputJack,False
+TILT_CV_INPUT,input,Tilt CV,205,289,69.426667,97.874667,24.5,24.5,Magitek2InputJack,False
+ABSORB_CV_INPUT,input,Absorb CV,260,250,88.053333,84.666667,24.5,24.5,Magitek2InputJack,False
+AUDIO_L_INPUT,input,Left / mono audio input; bind to the existing host input ID,78,337,26.416,114.130667,24.5,24.5,Magitek2InputJack,False
+AUDIO_R_INPUT,input,Right audio input; bind to the existing stereo host input ID,116,337,39.285333,114.130667,24.5,24.5,Magitek2InputJack,False
+MIX_CV_INPUT,input,Mix CV,260,289,88.053333,97.874667,24.5,24.5,Magitek2InputJack,False
+REVERSE_GATE_INPUT,input,Reverse gate input,150,269,50.8,91.101333,24.5,24.5,Magitek2InputJack,False
+TEMPO_INPUT,input,External tempo clock,40,250,13.546667,84.666667,24.5,24.5,Magitek2InputJack,False
+CV_OUTPUT,output,Reverb energy envelope CV,150,337,50.8,114.130667,24.5,24.5,Magitek2OutputJack,False
+LEFT_OUTPUT,output,Left / mono audio,184,337,62.314667,114.130667,24.5,24.5,Magitek2OutputJack,False
+RIGHT_OUTPUT,output,Right audio,222,337,75.184,114.130667,24.5,24.5,Magitek2OutputJack,False
+REVERSE_LIGHT,light,Effective reverse state,169,247,57.234667,83.650667,5,5,vesper_ui::VesperAmberLight,False
+SPEED_LIGHT,light,Modulation rate,15,178,5.08,60.282667,5,5,vesper_ui::VesperCyanLight,False
+CV_LIGHT,light,Energy envelope level,150,306,50.8,103.632,5,5,vesper_ui::VesperAmberLight,False
+TOP_LEFT_SCREW,screw,Optional cyan orb screw,10,10,3.386667,3.386667,15,15,CyanOrbScrew,False
+TOP_RIGHT_SCREW,screw,Optional cyan orb screw,290,10,98.213333,3.386667,15,15,CyanOrbScrew,False
+BOTTOM_LEFT_SCREW,screw,Optional cyan orb screw,10,370,3.386667,125.306667,15,15,CyanOrbScrew,False
+BOTTOM_RIGHT_SCREW,screw,Optional cyan orb screw,290,370,98.213333,125.306667,15,15,CyanOrbScrew,False

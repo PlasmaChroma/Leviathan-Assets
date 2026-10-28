@@ -1,0 +1,124 @@
+{
+  "browser": "Chrome Headless Shell 131.0.6778.204",
+  "scope": "0.3 material and label styling refresh; control geometry and animation code unchanged",
+  "retained_behavioral_report": "PREVIEW-VALIDATION.json",
+  "retained_behavioral_checks": 18,
+  "unchanged_sources_sha256": {
+    "src/vesper/VesperPanel.hpp": "3e9ac2abf4c3768fce87b7788f05cb0a192e44e23196ee35b4467ddc17f306de",
+    "src/vesper/VesperLayout.hpp": "98748edb96b1a64c4d95b016fb7d5b51a5ae9a530d1e89b57099a79fdaa7307d",
+    "src/vesper/VesperEchoField.hpp": "542fcd122c01d4290dc6c428605d3f0fe3c3e8011907ee7af99f88e9930ffb35",
+    "scripts/build_preview.py": "17118383f5adcfeb444380aa7f36edeed06b5206b5a07d30c58ed5bd306493a4"
+  },
+  "checks": {
+    "componentAnchorsUnchanged": true,
+    "cppAndPreviewLogicUnchanged": true,
+    "embeddedControlAssetsLoaded": true,
+    "darkSurfaceAndLabelsLoaded": true,
+    "lightSurfaceAndLabelsLoaded": true,
+    "finishButtonsSwitchAssets": true,
+    "liveAnimationAdvances": true,
+    "noPageConsoleOrRequestErrors": true,
+    "encodedMediaDecodesAtExpectedDuration": true
+  },
+  "errors": [],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "darkAssetDimensions": {
+    "background": {
+      "width": 600,
+      "height": 760
+    },
+    "labels": {
+      "width": 384,
+      "height": 486
+    }
+  },
+  "lightAssetDimensions": {
+    "background": {
+      "width": 600,
+      "height": 760
+    },
+    "labels": {
+      "width": 384,
+      "height": 486
+    }
+  },
+  "capture": {
+    "frames": 180,
+    "rate": 20,
+    "duration_seconds": 9,
+    "frames_present": 180
+  },
+  "finalState": {
+    "ready": true,
+    "time": 2.6,
+    "theme": "light",
+    "demo": "plucks",
+    "inputBalance": 0,
+    "reverse": false,
+    "reducedMotion": false,
+    "paused": true,
+    "activeRings": 2,
+    "pending": 0,
+    "input": 0.0002648525587845375,
+    "inputLeft": 0.0002586053768544224,
+    "inputRight": 0.00027095574334458383,
+    "wetLeft": 0.15491585165750374,
+    "wetRight": 0.11413207901173668,
+    "phase": 0.054187887895651224,
+    "onsetSerial": 2,
+    "parameters": {
+      "LEVEL_PARAM": 0.68,
+      "MIX_PARAM": 0.63,
+      "SIZE_PARAM": 0.9,
+      "SIZE_CV_AMOUNT_PARAM": 0.64,
+      "SPEED_PARAM": 0.62,
+      "PREDELAY_PARAM": 0.18,
+      "ABSORB_PARAM": 0.47,
+      "DEPTH_PARAM": 0.95,
+      "DEPTH_CV_AMOUNT_PARAM": 0.54,
+      "TILT_PARAM": 0.56,
+      "TILT_CV_AMOUNT_PARAM": 0.5,
+      "DECAY_PARAM": 0.85,
+      "DECAY_CV_AMOUNT_PARAM": 0.5,
+      "REVERSE_PARAM": 0
+    }
+  },
+  "exports": [
+    {
+      "path": "preview/Vesper-panel-animation.mp4",
+      "width": 600,
+      "height": 762,
+      "frames": 180,
+      "fps": 20,
+      "duration_seconds": 9,
+      "size_bytes": 483775,
+      "sha256": "27592b9f15933b649192b4ced8513414d8c6b11af89ab07455ab252a87d0a994"
+    },
+    {
+      "path": "preview/Vesper-EchoField-demo.gif",
+      "width": 600,
+      "height": 380,
+      "frames": 180,
+      "fps": 20,
+      "duration_seconds": 9,
+      "size_bytes": 2176813,
+      "sha256": "6a9fd26a9165655d37dd3b2b9cbf6082d1ff9170b797fbea62d6a2bab5634349"
+    },
+    {
+      "path": "preview/Vesper-interactive-dark.png",
+      "width": 1120,
+      "height": 1343,
+      "size_bytes": 979989,
+      "sha256": "23ebcfaf1524e7558e0b4fac5b0377e880f9b2d79d679463472f2b1dc715f6cb"
+    },
+    {
+      "path": "preview/Vesper-interactive-light.png",
+      "width": 1120,
+      "height": 1343,
+      "size_bytes": 973786,
+      "sha256": "5a2b5c69ffa90d6f1c4a5ce81cd105e95fd8240cecb3c7dcaeebf7ad0b742027"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,3 @@
+Pillow>=10
+fonttools>=4
+# Also requires the Inkscape CLI for SVG rendering.

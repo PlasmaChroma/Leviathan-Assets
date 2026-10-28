@@ -1,0 +1,24 @@
+{
+  "browser": "Chrome Headless Shell 131.0.6778.204",
+  "checks": {
+    "stereoLayout": true,
+    "predelayPending": true,
+    "predelayRelease": true,
+    "deterministicCapture": true,
+    "leftOnly": true,
+    "rightOnly": true,
+    "powerBasedStereoAggregation": true,
+    "silenceSettles": true,
+    "boundedSwell": true,
+    "reducedMotion": true,
+    "nativeSlider": true,
+    "balanceSlider": true,
+    "reverseButton": true,
+    "themeButton": true,
+    "panelGoldButton": true,
+    "panelKnobDrag": true,
+    "mobileNoOverflow": true,
+    "noPageErrors": true
+  },
+  "errors": []
+}

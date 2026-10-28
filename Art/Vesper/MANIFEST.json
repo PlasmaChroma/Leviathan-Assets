@@ -1,0 +1,76 @@
+{
+  "bundle": "VESPER \u2014 Leviathan Pro original panel and echo field",
+  "version": "0.3-hybrid",
+  "date": "2026-10-28",
+  "name_status": "working product name",
+  "hp": 20,
+  "rack_pixels": [
+    300,
+    380
+  ],
+  "artwork_finishes": [
+    "Obsidian",
+    "Pearl"
+  ],
+  "runtime_background_pixels": [
+    1200,
+    1520
+  ],
+  "display_rect_px": [
+    84,
+    38,
+    132,
+    66
+  ],
+  "counts": {
+    "knobs": 13,
+    "buttons": 1,
+    "params": 14,
+    "inputs": 12,
+    "outputs": 3,
+    "ports": 15,
+    "lights": 3,
+    "screws": 4,
+    "components": 36
+  },
+  "native_control_sizes_preserved": true,
+  "layout_structure": "Revision 0.2 geometry retained: local Size/Decay CV stacks, Depth/Tilt control-amount-CV lanes, Speed/Clock association, and stereo lower bank",
+  "surface_style": "Continuous curved front skin, dominant oval display rim, two small curved circuit cutouts, and a shared stereo I/O terrace",
+  "audio_input_binding": {
+    "adapter": "vesper_ui::AudioInputIds",
+    "mode": "explicit existing host left and right input IDs",
+    "layout_anchors": [
+      "AUDIO_L_INPUT",
+      "AUDIO_R_INPUT"
+    ],
+    "normalization": "owned by the existing host processor"
+  },
+  "input_telemetry_fields": [
+    "inputLeftRms01",
+    "inputRightRms01"
+  ],
+  "input_activity_aggregation": "square root of mean channel power from separate effective input RMS measurements",
+  "revision_changes": [
+    "Flowing surface composition combined with restrained depth and circuit reveals",
+    "Refreshed material and label styling in Obsidian and Pearl",
+    "All 36 component positions and sizes, display rectangle, and branding placement retained from revision 0.2",
+    "Stereo input bindings, telemetry, and C++ animation/control implementation unchanged"
+  ],
+  "verification_status": {
+    "engineering_baseline_revision": "0.2-structured-stereo",
+    "current_surface_checks": "passed: package validation, native-scale visual review, NanoSVG labels, nine browser/media surface checks",
+    "geometry_and_code_unchanged_from_baseline": true
+  },
+  "panel_scope": "Assets, original layout, integration adapter and visualization; owning processor is separate",
+  "entry_points": [
+    "README.md",
+    "preview/Vesper-comparison.png",
+    "preview/Vesper-design-evolution.png",
+    "preview/Vesper-interactive-preview.html",
+    "docs/INTEGRATION.md",
+    "docs/ANIMATION.md"
+  ],
+  "controls_source_commit": "a4f029f5cb8f50b37b685124f5c90aab9e0952a7",
+  "synthetic_demo": true,
+  "live_rack_tested": false
+}

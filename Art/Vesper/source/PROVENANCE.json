@@ -1,0 +1,100 @@
+{
+  "repository": "https://github.com/PlasmaChroma/Leviathan-Rack2",
+  "commit": "a4f029f5cb8f50b37b685124f5c90aab9e0952a7",
+  "retrieved": "2026-10-27",
+  "reused_assets": [
+    {
+      "path": "res/icon/HaloKnob2Back.svg",
+      "sha256": "c747846b91ca04758a9b147c99c25232c2d788a40d3cee554a6c856f5c93cf37",
+      "modified": false
+    },
+    {
+      "path": "res/icon/HaloKnobCenter.svg",
+      "sha256": "58970815264d44c13046bca7a2bafe375dd2aca40f005f012ccb59542159b787",
+      "modified": false
+    },
+    {
+      "path": "res/icon/HaloKnobCenterLit.svg",
+      "sha256": "50951f38704b0839b05cb1cccac2d200a38fdb5f97b85a565a823b67cb13984e",
+      "modified": false
+    },
+    {
+      "path": "res/icon/Eclipse2Knob.svg",
+      "sha256": "31410608e6ec1efbd7ec648f1b40d2fe973f9dd7184abdf9aa889d0e84502729",
+      "modified": false
+    },
+    {
+      "path": "res/icon/Eclipse2KnobShadow.svg",
+      "sha256": "56c458da47d5e14ad66c5510cb4fa3520ded10badae9f627c3c27b719d93c227",
+      "modified": false
+    },
+    {
+      "path": "res/icon/gear_knob_shadow.svg",
+      "sha256": "b7b2d300b25967e65f4d518282f63f786f808116bb65b95fbb2d207cae4aa9d7",
+      "modified": false
+    },
+    {
+      "path": "res/icon/gear_knob_tiny_dark.svg",
+      "sha256": "405d3257c9301a1c176e6112109364910f1fe92b81d1a3407ca404eafa984521",
+      "modified": false
+    },
+    {
+      "path": "res/icon/gold_button.svg",
+      "sha256": "6c6d312e62c933bb6108a430efd5ff92aea24a96ab95e7650b6490fff6bb81f0",
+      "modified": false
+    },
+    {
+      "path": "res/icon/magitek2_input_shadow_340.png",
+      "sha256": "530b6a5b938bec72ad8a7685ef0096fcb28eb218ba2a4673ee652fc2976e9ecb",
+      "modified": false
+    },
+    {
+      "path": "res/icon/magitek2_output_shadow_340.png",
+      "sha256": "6e556544c7e4f1ca37332202c86ee7a0d80538f147e2c8ea3d4dc422dcd2ca6f",
+      "modified": false
+    },
+    {
+      "path": "res/icon/magitek2_input_rackfinal_256.png",
+      "sha256": "99ccd9adf0481735140dcc7768d1d5f29b7e9699b37f26aee555f9ce2b975039",
+      "modified": false
+    },
+    {
+      "path": "res/icon/magitek2_output_rackfinal_256.png",
+      "sha256": "31bb588f10e7b69818779c8ebfa5d7e35fc381f269c8c8da603c888b3479b198",
+      "modified": false
+    },
+    {
+      "path": "res/icon/cyan_underlay.png",
+      "sha256": "fae1f6d02f63eaac0b0aa20e640b2a43c61b99fdc303a290b7c44e0aacffceab",
+      "modified": false
+    },
+    {
+      "path": "res/icon/cyan_orb.png",
+      "sha256": "a2e816504e8291c18b01b8c06a2a9775621766da2a242231926f7d43c4331019",
+      "modified": false
+    },
+    {
+      "path": "res/icon/Leviathan_Logo.png",
+      "sha256": "3238cb47f98eb330902ffd89335d644dea257c0ddd1a49a6bea03b7be053b14d",
+      "modified": false
+    }
+  ],
+  "new_artwork": {
+    "revision": "0.3-hybrid",
+    "dark": "source/Vesper-obsidian-generated.png",
+    "light": "source/Vesper-pearl-generated.png",
+    "generation_method": "built-in image generation from a placement guide and the two earlier VESPER surfaces; Pearl is a material edit of the hybrid Obsidian result",
+    "geometry_guide": "source/Vesper-structure-guide.svg",
+    "design_references": [
+      "source/reference/Vesper-01-fluid.png",
+      "source/reference/Vesper-02-structured.png"
+    ],
+    "processing": "Exact-dimension resampling for Rack packaging; controls, labels and animation remain separate",
+    "source_sha256": {
+      "source/Vesper-obsidian-generated.png": "ba4d638dafd1dc0fc953ba1c700db5edead4a2870193da3f4bd9279ce8184bce",
+      "source/Vesper-pearl-generated.png": "911eb12c54582383a3ce565cb12a857a1695cee7629c84de0309f57534a01a6c"
+    }
+  },
+  "functional_reference_sha256": "0b696b67e2ef5c6c9759dff715bea81fb8087e93bf03c4954a8fcdaf2884fd6a",
+  "functional_reference_note": "Original ErbeVerb bundle supplied the first functional checklist. User-confirmed stereo operation was added to the UI inventory in revision02. Revision03 retains that entire control layout and the same existing-host stereo bindings."
+}
