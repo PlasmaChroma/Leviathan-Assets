@@ -1,0 +1,145 @@
+{
+  "name": "Bathyal cyan glow button",
+  "version": "1.0.0",
+  "canvas_sizes_px": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "recommended_runtime_canvas_px": 256,
+  "format": {
+    "type": "PNG",
+    "channels": "RGBA8",
+    "alpha": "straight",
+    "color_space": "sRGB"
+  },
+  "geometry": {
+    "center_normalized": [
+      0.5,
+      0.5
+    ],
+    "outer_bezel_diameter_normalized": 0.72,
+    "lens_diameter_normalized": 0.45,
+    "socket_diameter_normalized": 0.466,
+    "outer_padding_fraction_per_side": 0.14,
+    "suggested_bezel_diameter_mm": 8.0,
+    "physical_size_is_design_estimate": true
+  },
+  "states": {
+    "order": [
+      "off-up",
+      "on-up",
+      "off-down",
+      "on-down"
+    ],
+    "independent_axes": [
+      "illumination",
+      "mechanical_press"
+    ],
+    "atlas_layout": "one horizontal row; each cell is the complete square canvas"
+  },
+  "layer_order_normal": [
+    "socket",
+    "lens-off or lens-off-pressed",
+    "bezel"
+  ],
+  "layer_order_emissive": [
+    "glow (optional, opacity 0.5)",
+    "lens-on or lens-on-pressed"
+  ],
+  "press": {
+    "travel_canvas_fraction_y": 0.0085,
+    "cap_scale": 0.975,
+    "pressed_color_factor": 0.92,
+    "upper_inner_shadow_strength": 0.42,
+    "geometry_baked_in_pressed_textures": true,
+    "add_runtime_geometry_transform": false,
+    "press_seconds": 0.065,
+    "release_seconds": 0.12,
+    "minimum_visible_hold_seconds": 0.075,
+    "note": "Interpolate the same-footprint up/down cap textures. Do not move the bezel."
+  },
+  "sources": {
+    "on": "source/cyan-button-master.png",
+    "off": "source/button-state-study.png, left tile",
+    "pressed": "Derived mechanically from the same on/off cap material to keep registration stable",
+    "reference": "User-supplied Temper Bathyal concept, left ACTIVE button"
+  },
+  "source_landmarks": {
+    "on_housing_center_px": [
+      618,
+      627
+    ],
+    "on_housing_radii_px": [
+      435,
+      448
+    ],
+    "on_cap_center_px": [
+      617.5,
+      629
+    ],
+    "on_cap_radii_px": [
+      272.5,
+      279
+    ],
+    "off_cap_center_px": [
+      365,
+      365
+    ],
+    "off_cap_radii_px": [
+      182.5,
+      187
+    ]
+  },
+  "assets": [
+    "res/BathyalGlowButton/64/layers/socket.png",
+    "res/BathyalGlowButton/64/layers/bezel.png",
+    "res/BathyalGlowButton/64/layers/lens-off.png",
+    "res/BathyalGlowButton/64/layers/lens-on.png",
+    "res/BathyalGlowButton/64/layers/lens-off-pressed.png",
+    "res/BathyalGlowButton/64/layers/lens-on-pressed.png",
+    "res/BathyalGlowButton/64/layers/glow.png",
+    "res/BathyalGlowButton/64/states/off-up.png",
+    "res/BathyalGlowButton/64/states/on-up.png",
+    "res/BathyalGlowButton/64/states/off-down.png",
+    "res/BathyalGlowButton/64/states/on-down.png",
+    "res/BathyalGlowButton/64/states-horizontal.png",
+    "res/BathyalGlowButton/128/layers/socket.png",
+    "res/BathyalGlowButton/128/layers/bezel.png",
+    "res/BathyalGlowButton/128/layers/lens-off.png",
+    "res/BathyalGlowButton/128/layers/lens-on.png",
+    "res/BathyalGlowButton/128/layers/lens-off-pressed.png",
+    "res/BathyalGlowButton/128/layers/lens-on-pressed.png",
+    "res/BathyalGlowButton/128/layers/glow.png",
+    "res/BathyalGlowButton/128/states/off-up.png",
+    "res/BathyalGlowButton/128/states/on-up.png",
+    "res/BathyalGlowButton/128/states/off-down.png",
+    "res/BathyalGlowButton/128/states/on-down.png",
+    "res/BathyalGlowButton/128/states-horizontal.png",
+    "res/BathyalGlowButton/256/layers/socket.png",
+    "res/BathyalGlowButton/256/layers/bezel.png",
+    "res/BathyalGlowButton/256/layers/lens-off.png",
+    "res/BathyalGlowButton/256/layers/lens-on.png",
+    "res/BathyalGlowButton/256/layers/lens-off-pressed.png",
+    "res/BathyalGlowButton/256/layers/lens-on-pressed.png",
+    "res/BathyalGlowButton/256/layers/glow.png",
+    "res/BathyalGlowButton/256/states/off-up.png",
+    "res/BathyalGlowButton/256/states/on-up.png",
+    "res/BathyalGlowButton/256/states/off-down.png",
+    "res/BathyalGlowButton/256/states/on-down.png",
+    "res/BathyalGlowButton/256/states-horizontal.png",
+    "res/BathyalGlowButton/512/layers/socket.png",
+    "res/BathyalGlowButton/512/layers/bezel.png",
+    "res/BathyalGlowButton/512/layers/lens-off.png",
+    "res/BathyalGlowButton/512/layers/lens-on.png",
+    "res/BathyalGlowButton/512/layers/lens-off-pressed.png",
+    "res/BathyalGlowButton/512/layers/lens-on-pressed.png",
+    "res/BathyalGlowButton/512/layers/glow.png",
+    "res/BathyalGlowButton/512/states/off-up.png",
+    "res/BathyalGlowButton/512/states/on-up.png",
+    "res/BathyalGlowButton/512/states/off-down.png",
+    "res/BathyalGlowButton/512/states/on-down.png",
+    "res/BathyalGlowButton/512/states-horizontal.png"
+  ]
+}

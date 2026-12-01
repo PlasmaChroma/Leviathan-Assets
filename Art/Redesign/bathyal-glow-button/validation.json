@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "canvas_px": 64,
+      "cap_masks_identical": true,
+      "bezel_unchanged_by_press": true,
+      "resampling_support_excluded_from_fixed_region": 0.05078125
+    },
+    {
+      "canvas_px": 128,
+      "cap_masks_identical": true,
+      "bezel_unchanged_by_press": true,
+      "resampling_support_excluded_from_fixed_region": 0.02734375
+    },
+    {
+      "canvas_px": 256,
+      "cap_masks_identical": true,
+      "bezel_unchanged_by_press": true,
+      "resampling_support_excluded_from_fixed_region": 0.015625
+    },
+    {
+      "canvas_px": 512,
+      "cap_masks_identical": true,
+      "bezel_unchanged_by_press": true,
+      "resampling_support_excluded_from_fixed_region": 0.009765625
+    }
+  ],
+  "rendering": "Raster exports and contact sheet inspected visually; integration compilation is recorded separately.",
+  "straight_alpha": true,
+  "transparent_rgb_zeroed": true
+}
